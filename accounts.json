@@ -5,14 +5,18 @@
     "pos": {
       "SPY": 12.954529546235964
     },
-    "startDay": "2026-12-02",
-    "dayStartEquity": 9560.054169235755,
+    "startDay": "2026-12-03",
+    "dayStartEquity": 9556.167810371882,
     "stopped": null
   },
   "gap": {
-    "cash": 9381.485033539335,
-    "pos": {},
-    "startDay": "2026-12-02",
+    "cash": 0,
+    "pos": {
+      "MSFT": 6.681342627817091,
+      "NVDA": 21.211353323822877,
+      "TSLA": 7.415154311914918
+    },
+    "startDay": "2026-12-03",
     "dayStartEquity": 9381.485033539335,
     "stopped": null
   },
@@ -21,8 +25,8 @@
     "pos": {
       "SPY": 6.1581394265544755
     },
-    "startDay": "2026-12-02",
-    "dayStartEquity": 9093.588827381427,
+    "startDay": "2026-12-03",
+    "dayStartEquity": 9089.469124477153,
     "stopped": null
   },
   "history": [
@@ -223,17 +227,23 @@
       "hold": 9560.05,
       "gap": 9381.49,
       "trend": 9091.32
+    },
+    {
+      "day": "2026-12-03",
+      "hold": 9556.17,
+      "gap": 9476.8,
+      "trend": 9089.47
     }
   ],
-  "lastOpen": "2026-11-13",
+  "lastOpen": "2026-12-03",
   "lastNews": {
-    "day": "2026-11-13",
+    "day": "2026-12-03",
     "scores": {
-      "SPY": -1,
+      "SPY": 0,
       "QQQ": 0,
       "AAPL": 0,
       "MSFT": 0,
-      "NVDA": 1,
+      "NVDA": 0,
       "TSLA": 0
     }
   },
