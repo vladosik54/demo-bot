@@ -5,21 +5,23 @@
     "pos": {
       "SPY": 12.954529546235964
     },
-    "startDay": "2026-12-23",
-    "dayStartEquity": 9494.115613845413,
+    "startDay": "2026-12-24",
+    "dayStartEquity": 9589.331406010248,
     "stopped": null
   },
   "gap": {
     "cash": 9506.830200214685,
     "pos": {},
-    "startDay": "2026-12-23",
+    "startDay": "2026-12-24",
     "dayStartEquity": 9506.830200214685,
     "stopped": null
   },
   "trend": {
-    "cash": 9028.170758299653,
-    "pos": {},
-    "startDay": "2026-12-23",
+    "cash": 4514.085379149827,
+    "pos": {
+      "SPY": 6.095172398332434
+    },
+    "startDay": "2026-12-24",
     "dayStartEquity": 9028.170758299653,
     "stopped": null
   },
@@ -281,6 +283,12 @@
       "hold": 9514.32,
       "gap": 9506.83,
       "trend": 9028.17
+    },
+    {
+      "day": "2026-12-24",
+      "hold": 9589.33,
+      "gap": 9506.83,
+      "trend": 9025.91
     }
   ],
   "lastOpen": "2026-12-23",
@@ -295,5 +303,5 @@
       "TSLA": 1
     }
   },
-  "lastClose": "2026-12-23"
+  "lastClose": "2026-12-24"
 }
